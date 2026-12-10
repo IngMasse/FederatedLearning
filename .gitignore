@@ -1,0 +1,15 @@
+# data and training artefacts (large)
+data/
+checkpoints/
+wandb/
+*.pt
+*.pth
+
+# python / notebooks / editors
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store

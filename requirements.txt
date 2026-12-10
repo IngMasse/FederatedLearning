@@ -1,0 +1,9 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+scikit-learn
+pandas
+matplotlib
+tqdm
+jupyter
+wandb   # optional: only for the experiment-tracking cell at the end of the centralized notebooks
